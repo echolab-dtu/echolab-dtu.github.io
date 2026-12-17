@@ -24,6 +24,9 @@ const noteData = {
     "Ethnographic travel agents: Experiments with perspectival models for urban planning - Csilla Duray, Anders Kristian Munk, Johan Irving Søltoft & Brit Winthereik",
     "Tinkering with cultural alignment: Notes from a gamified experiment with LLMs - Frederik Bay-Jørgensen & Anders Kristian Munk"
   ],
+  collaborators: [
+    "the European Association for the Study of Science and Technology Conference, September 8th-11th"
+  ],
 
 // OPTIONAL: Change section titles (right column)
   sectionTitles: {
